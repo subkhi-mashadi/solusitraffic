@@ -1,4 +1,5 @@
 import JsonLd from "../components/JsonLd";
+import Navbar from "../components/Navbar";
 import Link from "next/link";
 
 export default function Home() {
@@ -7,25 +8,7 @@ export default function Home() {
       <JsonLd />
 
       {/* --- NAVBAR --- */}
-      <nav className="sticky top-0 z-50 w-full bg-white/80 backdrop-blur-md border-b border-gray-100 shadow-sm">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-          <div className="text-xl font-bold text-blue-900 tracking-tight">
-            SOLUSI<span className="text-blue-600">TRAFFIC</span>
-          </div>
-          <div className="hidden md:flex space-x-8 text-sm font-medium text-gray-600">
-            <Link href="#layanan" className="hover:text-blue-600 transition">Layanan</Link>
-            <Link href="#keunggulan" className="hover:text-blue-600 transition">Keunggulan</Link>
-            <Link href="#harga" className="hover:text-blue-600 transition">Harga</Link>
-            <Link href="#faq" className="hover:text-blue-600 transition">FAQ</Link>
-          </div>
-          <Link 
-            href="https://wa.me/6285600666157?text=Halo%20SolusiTraffic,%20saya%20mau%20konsultasi%20SEO"
-            className="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-full text-sm font-semibold transition shadow-md"
-          >
-            Hubungi Kami
-          </Link>
-        </div>
-      </nav>
+      <Navbar />
 
       {/* --- HERO SECTION --- */}
       <header className="relative w-full bg-white overflow-hidden">

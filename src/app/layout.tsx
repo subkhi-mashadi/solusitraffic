@@ -6,7 +6,7 @@ const inter = Inter({ subsets: ["latin"] });
 
 // KONFIGURASI SEO UTAMA (Gantikan Yoast SEO)
 export const metadata: Metadata = {
-  metadataBase: new URL('https://username.github.io/solusitraffic'), // Ganti dengan URL GitHub Pages Anda nanti
+  metadataBase: new URL('https://solusitrafficio.vercel.app/'),
   title: {
     default: "SolusiTraffic - Jasa SEO & Optimasi Website Jogja Terbaik",
     template: "%s | SolusiTraffic Jogja"

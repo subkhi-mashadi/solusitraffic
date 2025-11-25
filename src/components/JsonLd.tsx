@@ -7,7 +7,7 @@ const JsonLd = () => {
     "description": "Jasa SEO dan Optimasi Website terbaik di Jogja.",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Jl. Contoh No. 123",
+      "streetAddress": "Jl. Wates Km. 10 No. 25, Kasihan",
       "addressLocality": "Yogyakarta",
       "addressRegion": "DI Yogyakarta",
       "postalCode": "55183",
@@ -19,7 +19,7 @@ const JsonLd = () => {
       "longitude": 110.36949
     },
     "url": "https://username.github.io/solusitraffic",
-    "telephone": "+628123456789", // Nomor WA Bisnis
+    "telephone": "+6285600666157",
     "priceRange": "$$"
   };
 
